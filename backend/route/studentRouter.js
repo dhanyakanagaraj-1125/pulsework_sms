@@ -17,8 +17,8 @@ router.get("/:id",getStudent)
 
 //router.get("/",getStudents);
 //router.post("/",upload.single("file"),validateSchema,addStudent);
-// router.post("/register",registerStudent);
-// router.post("/login",loginStudent);
+router.post("/register",registerStudent);
+ router.post("/login",loginStudent);
 // router.get("/profile",authMiddleware,getProfile)
 // //Admin only
 // router.post("/",authMiddleware,roleMiddleware("admin"),addStudent);
