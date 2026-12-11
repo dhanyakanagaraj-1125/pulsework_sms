@@ -39,7 +39,7 @@ jobs:
           VITE_SOCKET_URL: https://pulseworks-backend-hfck.onrender.com
 
   # 2. Backend tests
-backend-test:
+  backend-test:
   name: Backend Tests
   runs-on: ubuntu-latest
 
